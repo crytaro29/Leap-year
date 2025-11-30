@@ -1,11 +1,11 @@
 const starsContainer = document.getElementById('stars');
 const colors = [
-    'rgba(147, 51, 234, 0.3)',// violet
-    'rgba(236, 72, 153, 0.3)',// rose
-    'rgba(59, 130, 246, 0.3)',// bleu
-    'rgba(168, 85, 247, 0.3)' // violet clair
+    'rgba(147, 51, 234, 0.3)',
+    'rgba(236, 72, 153, 0.3)',
+    'rgba(59, 130, 246, 0.3)',
+    'rgba(168, 85, 247, 0.3)'
     ];
-for (let i = 0; i < 8; i++) {
+for (let idx = 0; idx < 8; idx++) {
     const cloud = document.createElement('div');
     cloud.className = 'nebula-cloud';
     cloud.style.width = (Math.random() * 300 + 200) + 'px';
@@ -18,7 +18,7 @@ for (let i = 0; i < 8; i++) {
     starsContainer.appendChild(cloud);
     }
 const starColors = ['white', '#a78bfa', '#ec4899', '#60a5fa', '#fbbf24'];
-for (let i = 0; i < 300; i++) {
+for (let idx = 0; idx < 300; idx++) {
 const star = document.createElement('div');
     star.className = 'star';
 if (Math.random() > 0.7) {
@@ -31,7 +31,7 @@ if (Math.random() > 0.7) {
         star.style.animationDelay = Math.random() * 3 + 's';
         starsContainer.appendChild(star);
         }
-for (let i = 0; i < 5; i++) {
+for (let idx = 0; idx < 5; idx++) {
 const shootingStar = document.createElement('div');
         shootingStar.className = 'shooting-star';
         shootingStar.style.left = Math.random() * 100 + '%';
@@ -56,7 +56,7 @@ if (year % 100 === 0) {
 if (year % 400 === 0) {
             isLeap = true;
                     }
-            } 
+            }
 else {
             isLeap = true;
                 }
@@ -64,9 +64,9 @@ else {
 if (isLeap) {
         result.textContent = `🎉 ${year} est une année bissextile !`;
         result.className = 'leap-year show';
-    } 
+    }
 else {
-        result.textContent = `📅 ${year} n'est pas une année bissextile.`;
+        result.textContent = `📅 ${year} count'est pas une année bissextile.`;
         result.className = 'not-leap-year show';
         }
         }
